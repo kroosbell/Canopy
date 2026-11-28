@@ -1,5 +1,11 @@
 # Canopy
 
+> **Fork note:** This fork adds support for Village in the Shade **Ver. 1.32** specifically fixing the quick save feature.
+
+> (Steam build 26775982). The original project is [Zorkats/Canopy](https://github.com/Zorkats/Canopy).
+
+> **Vibe Coded:** I made this update with the help of Claude Code (AI assistant). It pointed me the proper steps on updating the build. I tested it in game and reviewed the changes myself.
+
 The mod loader for the Steam version of Village in the Shade.
 
 **Canopy** (`dinput8.dll`) loads every mod in the game's `mods` folder and adds a **Mod Settings** page to the game's own options menu, where you can change each mod's settings. Mods can also replace the game's own data files, such as text and textures, by shipping them in `mods\<Mod>\data\`. The title screen shows Canopy's version and how many mods are installed in its bottom-right corner.
